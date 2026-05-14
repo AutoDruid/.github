@@ -18,9 +18,9 @@ To maintain a clean codebase and allow for rapid updates, Autodruid is split int
 
 ## Key Features (Autodruid App)
 
-*   🗺️ **Dynamic Biome Selection:** Choose your current map biome and load the appropriate gathering models.
-*   ⏱️ **Smart Limits:** Set strict farming boundaries based on total elapsed time or total resource quantity gathered.
-*   📊 **Real-time Tracking:** Monitor your yield, silver-per-hour equivalents, and current session statistics via a sleek desktop overlay.
+*    **Dynamic Biome Selection:** Choose your current map biome and load the appropriate gathering models.
+*    **Smart Limits:** Set strict farming boundaries based on total elapsed time or total resource quantity gathered.
+*    **Real-time Tracking:** Monitor your yield, silver-per-hour equivalents, and current session statistics via a sleek desktop overlay.
 
 
 ---
